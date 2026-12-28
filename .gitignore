@@ -10,6 +10,7 @@ DerivedData/
 !default.mode2v3
 *.perspectivev3
 !default.perspectivev3
+!*.xcodeproj/project.xcproj
 
 ## Obj-C/Swift specific
 *.hmap
